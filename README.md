@@ -106,9 +106,9 @@ https://github.com/bharathk572/Grocery-Store-Management-System
 - Tailwind CSS
 
 ### Databases
-- MySQL
 - MongoDB
 - Oracle SQL
+- MySQL
 
 ### Data Science
 - NumPy
@@ -171,7 +171,6 @@ Elite
 
 - 120+ LeetCode problems solved
 - Focused on Data Structures & Algorithms
-- Practicing interview and placement-oriented coding problems
 
 **LeetCode:**  
 https://leetcode.com/u/bharath_k_572/
@@ -182,7 +181,7 @@ https://leetcode.com/u/bharath_k_572/
 
 - **GitHub:** https://github.com/bharathk572
 - **LinkedIn:** https://www.linkedin.com/in/bharath-k-49034a318
-- **LeetCode:** https://leetcode.com/u/bharathk18/
+- **LeetCode:** https://leetcode.com/u/bharath_k_572/
 
 ---
 
