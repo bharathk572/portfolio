@@ -174,7 +174,7 @@ Elite
 - Practicing interview and placement-oriented coding problems
 
 **LeetCode:**  
-https://leetcode.com/u/bharathk18/
+https://leetcode.com/u/bharath_k_572/
 
 ---
 
