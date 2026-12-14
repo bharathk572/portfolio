@@ -1,13 +1,4 @@
-"use client";
-
 import Image from "next/image";
-import {
-  ArrowDownToLine,
-  ArrowUpRight,
-  ExternalLink,
-  Mail,
-} from "lucide-react";
-
 const skills = {
   programming: [
     "Java",
@@ -21,7 +12,6 @@ const skills = {
     "Spring Security",
     "JWT",
     "REST APIs",
-    "React",
     "HTML",
     "Tailwind CSS",
   ],
@@ -45,7 +35,6 @@ const skills = {
     "VS Code",
     "IntelliJ IDEA",
     "Postman",
-    "Swagger",
   ],
 
   coursework: [
@@ -70,9 +59,6 @@ const projects = [
       "Implemented JWT authentication with Spring Security.",
       "Built REST APIs with CRUD operations, filtering, sorting and pagination.",
       "Used DTOs, services and repositories to maintain a layered backend architecture.",
-      "Developed the frontend using React, TypeScript, Tailwind CSS, Axios and React Router.",
-      "Integrated Swagger for API documentation.",
-      "Deployed the frontend on Vercel and backend on Render.",
     ],
 
     technologies: [
@@ -152,669 +138,143 @@ const certifications = [
   },
 ];
 
-function SectionHeading({
-  number,
-  label,
-  title,
-}: {
-  number: string;
-  label: string;
-  title: string;
-}) {
-  return (
-    <div className="section-heading">
-      <div className="section-kicker">
-        <span>{number}</span>
-        <i />
-        <p>{label}</p>
-      </div>
+const socials = [
+  ["GitHub", "https://github.com/bharathk572"],
+  ["LinkedIn", "https://www.linkedin.com/in/bharath-k-49034a318"],
+  ["LeetCode", "https://leetcode.com/u/bharath_K_572/"],
+];
 
-      <h2>{title}</h2>
-    </div>
-  );
-}
-
-function SkillCategory({
-  title,
-  items,
-}: {
-  title: string;
-  items: string[];
-}) {
-  return (
-    <div className="skill-category">
-      <p className="skill-category-title">{title}</p>
-
-      <div className="skill-items">
-        {items.map((item) => (
-          <span className="skill-item" key={item}>
-            {item}
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function SocialLink({
-  href,
-  label,
-  children,
-}: {
-  href: string;
-  label: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noreferrer"
-      className="social-link"
-      aria-label={label}
-    >
-      {children}
-    </a>
-  );
+function Socials() {
+  return <div className="socials">
+    {socials.map(([name, href]) => (
+      <a key={name} href={href} target="_blank" rel="noreferrer">
+        {name} <span aria-hidden="true">↗</span>
+      </a>
+    ))}
+  </div>;
 }
 
 export default function Home() {
   return (
-    <main>
-
-      {/* ================= NAVBAR ================= */}
-
-      <header className="navbar">
-        <div className="nav-inner">
-
-          <a href="#home" className="logo">
-            Bharath K
-          </a>
-
-          <nav className="nav-links">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#certifications">Certifications</a>
-            <a href="#contact">Contact</a>
-          </nav>
-
-          <a
-            href="/resume.pdf"
-            download
-            className="nav-resume"
-          >
-            Resume
-            <ArrowDownToLine size={17} />
-          </a>
-
-        </div>
+    <div id="home">
+      <header>
+        <a className="logo" href="#home" aria-label="Bharath K home">BK</a>
+        <nav>
+          {["Projects", "About", "Skills", "Education", "Certifications", "Contact"].map(label =>
+            <a href={"#" + label.toLowerCase()} key={label}>{label}</a>
+          )}
+        </nav>
+        <a className="resume" href="/resume.pdf" download>Resume
+          <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
+          </svg>
+        </a>
       </header>
-
-
-      {/* ================= HERO ================= */}
-
-      <section id="home" className="hero">
-
-        <div className="hero-container">
-
-          <div className="hero-content">
-
-            <p className="hero-intro">
-              Hi, I&apos;m Bharath K
-            </p>
-
-            <h1 className="hero-title">
-              Computer Science
-              <br />
-              student building
-              <br />
-              <span className="hero-title-white">
-                practical software.
-              </span>
-            </h1>
-
-            <p className="hero-description">
-              Third-year Computer Science Engineering student at SSN College of Engineering, focused on Java, Spring Boot, full-stack development, backend engineering, and Data Structures & Algorithms.
-            </p>
-
-            <div className="hero-buttons">
-
-              <a
-                href="#projects"
-                className="primary-button"
-              >
-                View my work
-                <ArrowUpRight size={18} />
-              </a>
-
-              <a
-                href="/resume.pdf"
-                download
-                className="secondary-button"
-              >
-                <ArrowDownToLine size={18} />
-                Download Resume
-              </a>
-
+      <main>
+        <section className="hero">
+          <div>
+            <h1>Bharath K</h1>
+            <p className="intro">Backend development</p>
+            <p className="bio">I’m a third-year Computer Science and Engineering student at SSN College of Engineering. For SpendWise, I built REST APIs with Java and Spring Boot to authenticate users and track expenses.</p>
+            <div className="actions">
+              <a className="button" href="#projects">View projects</a>
+              <Socials />
             </div>
-
-            <div className="hero-socials">
-
-              <SocialLink
-                href="https://github.com/bharathk572"
-                label="GitHub"
-              >
-                GitHub
-              </SocialLink>
-
-              <SocialLink
-                href="https://www.linkedin.com/in/bharath-k-49034a318"
-                label="LinkedIn"
-              >
-                LinkedIn
-              </SocialLink>
-
-              <SocialLink
-                href="https://leetcode.com/u/bharath_K_572/"
-                label="LeetCode"
-              >
-                LeetCode
-              </SocialLink>
-
-            </div>
-
           </div>
-
-
-          {/* PHOTO */}
-
-          <div className="hero-photo-area">
-
-            <div className="photo-background">
-
-              <div className="grid-pattern" />
-
-              <div className="glow glow-one" />
-              <div className="glow glow-two" />
-
-              <div className="corner corner-top-left" />
-              <div className="corner corner-top-right" />
-              <div className="corner corner-bottom-left" />
-              <div className="corner corner-bottom-right" />
-
-            </div>
-
-            <div className="photo-wrapper">
-
-              <Image
-                src="/profile.jpg"
-                alt="Bharath K"
-                width={600}
-                height={700}
-                priority
-                className="profile-photo"
-              />
-
-            </div>
-
+          <div className="portrait">
+            <svg viewBox="0 0 500 500" aria-hidden="true">
+              {Array.from({ length: 20 }, (_, i) => (
+                <ellipse key={i} cx="250" cy="245" rx={145 + i * 5} ry="206"
+                  transform={`rotate(${i * 4 - 48} 250 245)`} />
+              ))}
+            </svg>
+            <Image src="/bharath.png" alt="Portrait of Bharath K" width={451} height={480} preload />
           </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================= ABOUT ================= */}
-
-      <section id="about" className="section about-section">
-
-        <div className="container">
-
-          <SectionHeading
-            number="01"
-            label="ABOUT"
-            title="A little about me."
-          />
-
-          <div className="about-grid">
-
-            <div className="about-focus">
-
-              <p className="small-label">
-                CURRENT FOCUS
-              </p>
-
-              <p className="focus-text">
-                Full-stack development, backend engineering
-                and problem solving.
-              </p>
-
-            </div>
-
-            <div className="about-text">
-
-              <p>
-                I&apos;m a Computer Science and Engineering
-                undergraduate at SSN College of Engineering.
-                My foundation includes Java, Object-Oriented
-                Programming, Data Structures &amp; Algorithms,
-                DBMS, Operating Systems and Computer Networks.
-              </p>
-
-              <p>
-                My current development work focuses on
-                Spring Boot, Spring Security, REST APIs,
-                React, TypeScript and relational databases.
-                I enjoy building practical applications and
-                understanding how different parts of a
-                software system work together.
-              </p>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================= SKILLS ================= */}
-
-      <section id="skills" className="section skills-section">
-
-        <div className="container">
-
-          <SectionHeading
-            number="02"
-            label="SKILLS"
-            title="Technologies I work with."
-          />
-
-          <div className="skills-grid">
-
-            <SkillCategory
-              title="PROGRAMMING LANGUAGES"
-              items={skills.programming}
-            />
-
-            <SkillCategory
-              title="WEB & BACKEND"
-              items={skills.webBackend}
-            />
-
-            <SkillCategory
-              title="DATABASES"
-              items={skills.databases}
-            />
-
-            <SkillCategory
-              title="DATA SCIENCE"
-              items={skills.dataScience}
-            />
-
-            <SkillCategory
-              title="TOOLS"
-              items={skills.tools}
-            />
-
-            {/* COURSEWORK IS HERE — INSIDE SKILLS */}
-
-            <SkillCategory
-              title="RELEVANT COURSEWORK"
-              items={skills.coursework}
-            />
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================= PROJECTS ================= */}
-
-      <section id="projects" className="section projects-section">
-
-        <div className="container">
-
-          <SectionHeading
-            number="03"
-            label="SELECTED WORK"
-            title="Projects I&apos;ve built."
-          />
-
-          <div className="projects-list">
-
-            {projects.map((project) => (
-
-              <article
-                className="project-card"
-                key={project.title}
-              >
-
-                <div className="project-number">
-                  {project.number}
-                </div>
-
-                <div className="project-main">
-
-                  <p className="project-label">
-                    {project.number === "01"
-                      ? "FEATURED PROJECT"
-                      : "PROJECT"}
-                  </p>
-
-                  <h3>{project.title}</h3>
-
-                  <p className="project-subtitle">
-                    {project.subtitle}
-                  </p>
-
-                  <p className="project-description">
-                    {project.description}
-                  </p>
-
-                  <ul className="project-points">
-
-                    {project.points.map((point) => (
-                      <li key={point}>
-                        {point}
-                      </li>
-                    ))}
-
-                  </ul>
-
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="github-button"
-                  >
-                    View on GitHub
-                    <ExternalLink size={16} />
-                  </a>
-
-                </div>
-
-                <div className="project-tech">
-
-                  {project.technologies.map((tech) => (
-                    <span
-                      className="technology"
-                      key={tech}
-                    >
-                      {tech}
-                    </span>
-                  ))}
-
-                </div>
-
-              </article>
-
-            ))}
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-{/* ================= HIGHLIGHTS ================= */}
-
-<section className="highlights-section">
-
-  <div className="container">
-
-    <div className="section-heading">
-
-      <div className="section-kicker">
-        <span>03</span>
-        <i></i>
-        <p>HIGHLIGHTS</p>
-      </div>
-
-      <h2>
-        A few numbers that reflect my work.
-      </h2>
-
-    </div>
-
-    <div className="highlights-grid">
-
-      <div className="highlight">
-        <strong>120+</strong>
-        <span>LeetCode Problems</span>
-      </div>
-
-      <div className="highlight">
-        <strong>2</strong>
-        <span>Software Projects</span>
-      </div>
-
-      <div className="highlight">
-        <strong>2</strong>
-        <span>NPTEL Elite Certifications</span>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-      {/* ================= EDUCATION ================= */}
-
-      <section id="education" className="section education-section">
-
-        <div className="container">
-
-          <SectionHeading
-            number="04"
-            label="EDUCATION"
-            title="Academic background."
-          />
-
-          <div className="education-list">
-
-            {education.map((item) => (
-
-              <div
-                className="education-row"
-                key={item.institution + item.period}
-              >
-
-                <div className="education-period">
-                  {item.period}
-                </div>
-
-                <div className="education-details">
-
-                  <h3>
-                    {item.institution}
-                  </h3>
-
-                  <p>
-                    {item.degree}
-                  </p>
-
-                </div>
-
-                <div className="education-result">
-                  {item.result}
-                </div>
-
+        </section>
+
+        <section id="projects">
+          <h2>Selected projects</h2>
+          {projects.map(project => (
+            <article key={project.title}>
+              <svg className="symbol" viewBox="0 0 32 32" aria-hidden="true">
+                {project.number === "01"
+                  ? <path d="M5 10V8q0-2 2-2l15-3v7M7 10h19v17H7q-2 0-2-2V8m21 8h-5a3 3 0 0 0 0 6h5"/>
+                  : <path d="M3 5h4l4 16h14l4-12H8m7 17a1 1 0 1 1-2 0 1 1 0 1 1 2 0m10 0a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/>}
+              </svg>
+              <div>
+                <h3>{project.title}</h3>
+                <p>{project.subtitle}</p>
+                <details>
+                  <summary>Project details</summary>
+                  <p>{project.description}</p>
+                  <ul>{project.points.map(point => <li key={point}>{point}</li>)}</ul>
+                  <p><b>Stack</b> · {project.technologies.join(", ")}</p>
+                </details>
               </div>
+              <a href={project.github} target="_blank" rel="noreferrer">View on GitHub ↗</a>
+            </article>
+          ))}
+        </section>
 
-            ))}
-
+        <section id="about" className="split">
+          <h2>About me</h2>
+          <div className="focus">
+            <h3>Current focus</h3>
+            <p>Backend engineering with Java and Spring Boot</p>
           </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================= CERTIFICATIONS ================= */}
-
-      <section
-        id="certifications"
-        className="section certifications-section"
-      >
-
-        <div className="container">
-
-          <SectionHeading
-            number="05"
-            label="CERTIFICATIONS"
-            title="Continuous learning."
-          />
-
-          <div className="certification-grid">
-
-            {certifications.map((certificate) => (
-
-              <article
-                className="certificate-card"
-                key={certificate.title}
-              >
-
-                <p className="certificate-provider">
-                  {certificate.provider}
-                </p>
-
-                <h3>
-                  {certificate.title}
-                </h3>
-
-                <p className="certificate-result">
-                  {certificate.result}
-                </p>
-
-              </article>
-
-            ))}
-
+          <div>
+            <p>I study Computer Science and Engineering at SSN College of Engineering. My interests include API design, database management and application security.</p>
+            <p>I’ve solved 150+ problems on LeetCode to sharpen my skills in data structures and algorithms.</p>
           </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================= CONTACT ================= */}
-
-      <section
-        id="contact"
-        className="section contact-section"
-      >
-
-        <div className="container">
-
-          <div className="contact-grid">
-
-            <div className="contact-intro">
-
-              <div className="section-kicker">
-                <span>06</span>
-                <i />
-                <p>CONTACT</p>
+        </section>
+        <section id="skills" className="split">
+          <h2>Skills</h2>
+          <dl>
+            {Object.entries({
+              Languages: skills.programming,
+              "Web & backend": skills.webBackend,
+              Databases: skills.databases,
+              "Data science": skills.dataScience,
+              Tools: skills.tools,
+              Coursework: skills.coursework,
+            }).map(([label, items]) => (
+              <div key={label}><dt>{label}</dt><dd>{items.join(", ")}</dd></div>
+            ))}
+          </dl>
+        </section>
+        <section id="education" className="split">
+          <h2>Education</h2>
+          <div>
+            {education.map(item => (
+              <div className="entry" key={item.period}>
+                <small>{item.period}</small>
+                <h3>{item.institution}</h3>
+                <p>{item.degree} · {item.result}</p>
               </div>
-
-              <h2>
-                Let&apos;s connect.
-              </h2>
-
-              <p>
-                I&apos;m interested in software development
-                internships, backend engineering and
-                opportunities where I can learn, contribute
-                and build useful software.
-              </p>
-
-            </div>
-
-            <div className="contact-links">
-
-              <a
-                href="mailto:bharathk12572@gmail.com"
-                className="contact-link"
-              >
-                <span className="contact-link-left">
-                  <Mail size={20} />
-                  bharathk12572@gmail.com
-                </span>
-
-                <ArrowUpRight size={19} />
-              </a>
-
-              <a
-                href="https://github.com/bharathk572"
-                target="_blank"
-                rel="noreferrer"
-                className="contact-link"
-              >
-                <span className="contact-link-left">
-                  GitHub
-                </span>
-
-                <ArrowUpRight size={19} />
-              </a>
-
-              <a
-                href="https://www.linkedin.com/in/bharath-k-49034a318"
-                target="_blank"
-                rel="noreferrer"
-                className="contact-link"
-              >
-                <span className="contact-link-left">
-                  LinkedIn
-                </span>
-
-                <ArrowUpRight size={19} />
-              </a>
-
-              <a
-                href="https://leetcode.com/u/bharath_K_572/"
-                target="_blank"
-                rel="noreferrer"
-                className="contact-link"
-              >
-                <span className="contact-link-left">
-                  LeetCode
-                </span>
-
-                <ArrowUpRight size={19} />
-              </a>
-
-            </div>
-
+            ))}
           </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================= FOOTER ================= */}
-
-      <footer className="footer">
-
-        <div className="footer-inner">
-
-          <p>
-            ©2026 Bharath K
-          </p>
-
-         
-        </div>
-
-      </footer>
-
-    </main>
+        </section>
+        <section id="certifications" className="split">
+          <h2>Certifications</h2>
+          <div>
+            {certifications.map(item => (
+              <div className="entry" key={item.title}>
+                <h3>{item.title}</h3>
+                <p>{item.provider} · {item.result}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+        <section id="contact" className="split">
+          <h2>Get in touch</h2>
+          <div>
+            <p>I’m interested in software development internships, especially in backend engineering, where I can learn, contribute and build useful software.</p>
+            <a className="email" href="mailto:bharathk12572@gmail.com">bharathk12572@gmail.com ↗</a>
+            <Socials />
+          </div>
+        </section>
+      </main>
+      <footer>© 2026 Bharath K <a href="#home">Back to top ↑</a></footer>
+    </div>
   );
 }
