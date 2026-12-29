@@ -66,8 +66,7 @@ export default function Home() {
 
           <section id="about">
             <h2>About me</h2>
-            <p>I focus on backend development with Java and Spring Boot. I’m especially interested in API design, database management and application security.</p>
-            <p>I’ve solved 150+ problems on LeetCode to sharpen my skills in data structures and algorithms.</p>
+            <p>I build backend services with Java and Spring Boot. I’m particularly interested in how API design, database structure and access controls work together to keep user data secure.</p>
           </section>
 
           <section id="skills">
