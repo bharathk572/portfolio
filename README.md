@@ -2,7 +2,7 @@
 
 [Live portfolio](https://bharathk-portfolio.vercel.app/) · [Résumé (PDF)](public/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/bharath-k-49034a318) · [GitHub](https://github.com/bharathk572)
 
-I’m a third-year Computer Science and Engineering student at SSN College of Engineering. I focus on backend development with Java and Spring Boot, particularly API design, database management and application security. I’ve solved [150+ problems on LeetCode](https://leetcode.com/u/bharath_K_572/).
+I’m a third-year Computer Science and Engineering student at SSN College of Engineering. I focus on backend development with Java and Spring Boot, particularly API design, database management and application security. 
 
 ## Selected projects
 
