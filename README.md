@@ -16,7 +16,7 @@ A Java Swing desktop application with separate workflows for administrators and 
 
 ## About this site
 
-The portfolio uses Next.js 16, React 19, TypeScript and plain CSS. Next.js generates the homepage as static HTML. Visitors can expand project details, review my [skills and coursework](https://bharathk-portfolio.vercel.app/#skills), browse my [education](https://bharathk-portfolio.vercel.app/#education) and [NPTEL certifications](https://bharathk-portfolio.vercel.app/#certifications), or [get in touch](https://bharathk-portfolio.vercel.app/#contact).
+The portfolio uses Next.js 16, React 19, TypeScript and plain CSS. Next.js generates the homepage as static HTML. Visitors can expand project details, review my [skills](https://bharathk-portfolio.vercel.app/#skills), browse my [education and coursework](https://bharathk-portfolio.vercel.app/#education) and [NPTEL certifications](https://bharathk-portfolio.vercel.app/#certifications), or [get in touch](https://bharathk-portfolio.vercel.app/#contact).
 
 ## Run locally
 

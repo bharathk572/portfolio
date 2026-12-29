@@ -21,6 +21,8 @@
 /build
 
 # misc
+/.agents/
+/skills-lock.json
 .DS_Store
 *.pem
 
