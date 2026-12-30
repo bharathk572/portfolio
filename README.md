@@ -10,9 +10,9 @@ I’m a third-year Computer Science and Engineering student at SSN College of En
 
 A full-stack expense tracker with a React and TypeScript interface. I built the REST APIs with Spring Boot, secured them with Spring Security and JWT, and used MySQL to store expenses. Users can filter, sort and page through their records.
 
-### [Grocery Store Management System](https://github.com/bharathk572/Grocery-Store-Management-System)
+### [GroKart](https://github.com/bharathk572/GroKart)
 
-A Java Swing desktop application with separate workflows for administrators and customers. It supports inventory management, shopping carts, coupons, billing and sales reports. Java Collections manage the application data, and file storage preserves it between sessions.
+A Java Swing and MySQL desktop app for grocery inventory and checkout. A single transaction records each order and updates stock. Receipts and sales reports use the prices and discounts saved at checkout.
 
 ## About this site
 

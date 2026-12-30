@@ -51,16 +51,16 @@ export default function Home() {
               <a href="https://github.com/bharathk572/SpendWise" aria-label="View SpendWise on GitHub">View on GitHub</a>
             </article>
             <article>
-              <h3>Grocery Store Management System</h3>
+              <h3>GroKart</h3>
               <p>A Java Swing desktop app for running a grocery store. Staff manage stock and review sales, while customers can fill a cart, apply coupons and check out.</p>
               <details>
                 <summary>Implementation</summary>
                 <ul>
                   <li>Built separate customer and administrator workflows for inventory, billing, sales reports and order history.</li>
-                  <li>Used Java Collections to manage data in memory and file I/O to save it between sessions.</li>
+                  <li>Used JDBC and MySQL transactions to save orders and update stock together, even when two customers try to buy the last item.</li>
                 </ul>
               </details>
-              <a href="https://github.com/bharathk572/Grocery-Store-Management-System" aria-label="View Grocery Store Management System on GitHub">View on GitHub</a>
+              <a href="https://github.com/bharathk572/GroKart" aria-label="View GroKart on GitHub">View on GitHub</a>
             </article>
           </section>
 
